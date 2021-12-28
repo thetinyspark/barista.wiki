@@ -33,24 +33,33 @@ There's multiple ways to render a DisplayObject with Barista.
 The easiest one is also the recommended way: 
 
 ```typescript
-// create the scene/stage
-const stage = new Stage();
 
-// load image
-const image = document.getElementById("my_img");
+function start(){
+    window.removeEventListener("load", start);
 
-// create texture from image
-const texture = Texture.createFromSource("my_tex", image);
+    // create the scene/stage
+    const stage = new Stage();
 
-// create display object
-const sprite = DisplayObject.createFromTexture(texture);
+    // adds canvas to html page
+    document.body.appendChild(stage.getRenderer().getCanvas());
 
-// add display object to the stage children list
-stage.addChild(sprite);
+    // load image
+    const image = document.getElementById("my_img_id");
 
-// render next frame
-stage.nextFrame();
-// And voilà !
+    // create texture from image
+    const texture = Texture.createFromSource("my_tex", image);
+
+    // create display object
+    const sprite = DisplayObject.createFromTexture(texture);
+
+    // add display object to the stage children list
+    stage.addChild(sprite);
+
+    // render next frame
+    stage.nextFrame();
+    // And voilà !
+}
+
 ```
 
 ## Is that all ? 
