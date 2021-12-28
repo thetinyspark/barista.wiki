@@ -6,7 +6,7 @@ DisplayObjectContainer are usefull if you want to group DisplayObject objects to
 
 A DisplayObjectContainer object inherits from DisplayObject so it can be rendered.
 You can set the "texture" property of a DisplayObjectContainer, but it would be useless, 
-because the main purpose of a DisplayObjectContainer is to contain "children" (displaypbjects)
+because the main purpose of a DisplayObjectContainer is to contain "children" (displayobjects)
 and render them. 
 
 ## How to create a DisplayObjectContainer ? 
