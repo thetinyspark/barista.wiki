@@ -31,7 +31,21 @@ const sprite = DisplayObject.createFromTexture(texture);
 
 There's multiple ways to render a DisplayObject with Barista. 
 The easiest one is also the recommended way: 
-
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="dist/main.js"></script>
+</head>
+<body>
+    <img src="./moocaccino.png" alt="moocaccino logo" id="my_img_id"/>
+</body>
+</html>
+```
 ```typescript
 
 function start(){
@@ -59,6 +73,8 @@ function start(){
     stage.nextFrame();
     // And voilà !
 }
+
+window.addEventListener("load", start);
 
 ```
 
