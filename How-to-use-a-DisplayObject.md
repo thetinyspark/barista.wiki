@@ -1,4 +1,4 @@
-# What is a DisplayObject ? 
+## What is a DisplayObject ? 
 
 In order to display things with Barista, you have to use DisplayObjects. 
 DisplayObjects are inspired by AS3 DisplayObject class (which is abstract, so not instanciable). 
@@ -17,7 +17,7 @@ That's why DisplayObjects have a set of transformation properties like:
 
 etc etc ...
 
-# How to create a DisplayObject ? 
+## How to create a DisplayObject ? 
 
 Here is the easiest way to create a DisplayObject from an Image
 
@@ -27,7 +27,7 @@ const sprite = DisplayObject.createFromTexture(texture);
 // And voilà !
 ```
 
-#How to render a DisplayObject ? 
+## How to render a DisplayObject ? 
 
 There's multiple ways to render a DisplayObject with Barista. 
 The easiest one is also the recommended way: 
@@ -53,7 +53,7 @@ stage.nextFrame();
 // And voilà !
 ```
 
-# Is that all ? 
+## Is that all ? 
 No. Obviously not, this is just the very beginning. 
 Try to manipulate the object properties, or add more objects, on the stage.
 
